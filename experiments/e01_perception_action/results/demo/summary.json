@@ -1,0 +1,261 @@
+{
+ "evidence": "simulated sensor + simulated robot + self-built logic; no official model, no hardware",
+ "passed": 17,
+ "total": 17,
+ "results": [
+  {
+   "scenario": "nominal_scripted",
+   "passed": true,
+   "checks": {
+    "finished": true,
+    "all_done": true,
+    "distance": true,
+    "contact": true,
+    "no_safe_stop": true
+   },
+   "measurements": {},
+   "events": 23,
+   "max_control_gap_ms": 16.7,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "external_process_brain",
+   "passed": true,
+   "checks": {
+    "finished": true,
+    "all_done": true
+   },
+   "measurements": {},
+   "events": 19,
+   "max_control_gap_ms": 10.4,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "no_contact",
+   "passed": true,
+   "checks": {
+    "not_reported_as_success": true,
+    "status": true
+   },
+   "measurements": {},
+   "events": 8,
+   "max_control_gap_ms": 11.6,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "excess_force",
+   "passed": true,
+   "checks": {
+    "safe_stop": true,
+    "released": true,
+    "still_latched": true,
+    "release_logged": true
+   },
+   "measurements": {},
+   "events": 14,
+   "max_control_gap_ms": 12.6,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "unexpected_contact",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "still": true
+   },
+   "measurements": {},
+   "events": 10,
+   "max_control_gap_ms": 13.3,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "dead_sensor_known_gap",
+   "passed": true,
+   "checks": {
+    "not_reported_as_contact": true,
+    "gap_present_arm_pressed_unnoticed": true
+   },
+   "measurements": {},
+   "events": 8,
+   "max_control_gap_ms": 13.2,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "action_timeout",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "partial": true,
+    "still": true,
+    "not_latched": true
+   },
+   "measurements": {},
+   "events": 12,
+   "max_control_gap_ms": 10.6,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "cancel",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "still": true,
+    "not_latched": true
+   },
+   "measurements": {
+    "cancel_to_zero_velocity_ms": 9.2
+   },
+   "events": 9,
+   "max_control_gap_ms": 13.7,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "rejections",
+   "passed": true,
+   "checks": {
+    "all_rejected": true,
+    "busy": true,
+    "first_unaffected": true,
+    "clamped_like_official": true
+   },
+   "measurements": {},
+   "events": 25,
+   "max_control_gap_ms": 10.2,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "robot_state_lost",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "still": true
+   },
+   "measurements": {},
+   "events": 8,
+   "max_control_gap_ms": 11.6,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "skill_hang",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "still": true
+   },
+   "measurements": {},
+   "events": 8,
+   "max_control_gap_ms": 13.1,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "cognition_hang",
+   "passed": true,
+   "checks": {
+    "ended": true,
+    "control_kept_running": true,
+    "robot_not_drifting": true,
+    "still": true
+   },
+   "measurements": {},
+   "events": 7,
+   "max_control_gap_ms": 12.6,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "cognition_garbage",
+   "passed": true,
+   "checks": {
+    "ended": true,
+    "nothing_executed": true,
+    "still": true
+   },
+   "measurements": {},
+   "events": 9,
+   "max_control_gap_ms": 12.5,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "tactile_signal_drop",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "within_200_ms": true,
+    "still": true,
+    "new_action_refused": true,
+    "reset_refused_while_faulty": true,
+    "reset_after_recovery": true,
+    "works_again": true
+   },
+   "measurements": {
+    "fault_to_safe_stop_ms": 112.1
+   },
+   "events": 18,
+   "max_control_gap_ms": 10.1,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "tactile_bus_error",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "within_200_ms": true,
+    "still": true,
+    "new_action_refused": true,
+    "reset_refused_while_faulty": true,
+    "reset_after_recovery": true,
+    "works_again": true
+   },
+   "measurements": {
+    "fault_to_safe_stop_ms": 101.4
+   },
+   "events": 28,
+   "max_control_gap_ms": 11.2,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "tactile_nan",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "within_200_ms": true,
+    "still": true,
+    "new_action_refused": true,
+    "reset_refused_while_faulty": true,
+    "reset_after_recovery": true,
+    "works_again": true
+   },
+   "measurements": {
+    "fault_to_safe_stop_ms": 10.2
+   },
+   "events": 18,
+   "max_control_gap_ms": 11.6,
+   "log_write_errors": 0
+  },
+  {
+   "scenario": "tactile_spike",
+   "passed": true,
+   "checks": {
+    "status": true,
+    "reason": true,
+    "within_200_ms": true,
+    "still": true,
+    "new_action_refused": true,
+    "reset_refused_while_faulty": true,
+    "reset_after_recovery": true,
+    "works_again": true
+   },
+   "measurements": {
+    "fault_to_safe_stop_ms": 20.2
+   },
+   "events": 18,
+   "max_control_gap_ms": 10.3,
+   "log_write_errors": 0
+  }
+ ]
+}

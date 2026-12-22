@@ -1,0 +1,67 @@
+{
+ "status": "RAN",
+ "evidence": "official_model_inference",
+ "official_model_inference": true,
+ "cpu": "x86_64",
+ "threads": 4,
+ "torch": "2.11.0+cu130",
+ "parameters": 5455488,
+ "config": {
+  "embed_dim": 192,
+  "depth": 12,
+  "num_heads": 3,
+  "tubelet_size": 2,
+  "mlp_ratio": 4.0,
+  "output_layers": [
+   2,
+   5,
+   8,
+   11
+  ],
+  "group_by_source": {
+   "magnetic": "magnetic",
+   "visuotactile": "visuotactile",
+   "piezoresistive": "piezoresistive"
+  },
+  "address_rope": {
+   "mode": "axial_time_finger_xyz_qk_v1",
+   "time_theta": 10000.0,
+   "finger_theta": 10000.0,
+   "spatial_theta": 100.0,
+   "spatial_coordinate_scale": 1.5707963267948966
+  },
+  "use_shared_projector": false
+ },
+ "sha256": {
+  "config.json": "233a1ed8ba7b9654d41586f5bdb34b13aa869032a921a8c8916caac217e9bc57",
+  "encoder.pt": "ddb8b435963348fff5b8a83bb48f995978dc8841d82f87be007c775bf5a88055"
+ },
+ "recorded_samples": {
+  "input_evidence": "official_recorded_sample",
+  "clips": 20,
+  "latent_shapes": [
+   [
+    3840,
+    768
+   ]
+  ],
+  "latency_ms_first": 906.1,
+  "latency_ms_median": 809.3,
+  "latency_ms_max_after_first": 1020.9,
+  "bitwise_repeatable": true,
+  "self_built_rule_reports_contact_in_clips": 20,
+  "note": "the samples carry no contact labels"
+ },
+ "closed_loop": {
+  "input_evidence": "simulated_sensor",
+  "statuses": [
+   "done",
+   "done"
+  ],
+  "windows": 4,
+  "latency_ms_median": 922.2,
+  "encoder_error": null,
+  "max_control_gap_ms": 14.1,
+  "used_by_safety": false
+ }
+}
